@@ -55,8 +55,8 @@ Use only low-voltage loads for this prototype. Do not connect 230V mains without
 - Temperature-based fan control
 
 ## Team
-- Member 1:
-- Member 2:
-- Member 3:
-- Member 4:
-- Member 5:
+- Member 1: sakthi eswaran S
+- Member 2: athish p u
+- Member 3: sathishkumar s
+- Member 4: gowtham m
+- Member 5: dharanidharan a
